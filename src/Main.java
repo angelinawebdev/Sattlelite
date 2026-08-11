@@ -16,11 +16,13 @@ public class Main {
             System.out.println("2. Advance One Tick");
             System.out.println("3. Ping Satellite");
             System.out.println("0. Quit");
-            System.out.print("Choose: ");
 
             String choice = input.nextLine();
 
             switch (choice) {
+
+                case "0":
+                    universe.hashCode()
 
                 case "1":
                     universe.listSatellites();

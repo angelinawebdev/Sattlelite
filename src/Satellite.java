@@ -8,6 +8,7 @@ public class Satellite {
         this.name = name;
         this.type = type;
         this.health = 100;
+        this.score = 50;
     }
 
     public void ping() {
@@ -21,5 +22,7 @@ public class Satellite {
     @Override
     public String toString() {
         return name + " | " + type + " | Health: " + health;
+        System.out.println(name + "is responding.");
+
     }
 }
